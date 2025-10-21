@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # habit-native
 =======
-# Welcome to your Expo app 👋
+# Welcome to Habit Tracker Expo App (Copying from a YT tutorial)
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
